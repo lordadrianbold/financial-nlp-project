@@ -1,0 +1,25 @@
+# Week 1 - data collection & exploration
+pandas
+numpy
+matplotlib
+datasets      # Hugging Face datasets library, for Financial PhraseBank
+
+# Week 2 - baseline model
+scikit-learn
+
+# Week 3 - transformer models
+transformers
+torch
+
+# Week 4 - real SEC filing fetch
+requests
+beautifulsoup4
+
+# Week 5 - signal test correlation
+scipy
+
+# Optional S3 uploads - only used if S3_BUCKET env var is set
+boto3
+
+
+

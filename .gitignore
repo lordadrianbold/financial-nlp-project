@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/raw/*.csv
+data/raw/*.json
+data/processed/*
+results/*.png
+.DS_Store

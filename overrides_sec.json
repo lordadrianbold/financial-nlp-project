@@ -1,0 +1,15 @@
+{
+  "containerOverrides": [
+    {
+      "name": "financial-nlp-container",
+      "command": [
+        "sh",
+        "-c",
+        "python src/fetch_10k_risk_factors.py && python src/score_risk_factors_sentiment.py"
+      ]
+    }
+  ]
+}
+
+
+

@@ -1,0 +1,33 @@
+{
+  "family": "financial-nlp-task",
+  "networkMode": "awsvpc",
+  "requiresCompatibilities": ["FARGATE"],
+  "cpu": "2048",
+  "memory": "8192",
+  "taskRoleArn": "arn:aws:iam::816069143878:role/ts-forecast-task-role",
+  "executionRoleArn": "arn:aws:iam::816069143878:role/ecsTaskExecutionRole",
+  "containerDefinitions": [
+    {
+      "name": "financial-nlp-container",
+      "image": "816069143878.dkr.ecr.us-east-1.amazonaws.com/financial-nlp-project:latest",
+      "essential": true,
+      "environment": [
+        {
+          "name": "S3_BUCKET",
+          "value": "ts-forecast-project-816069143878"
+        }
+      ],
+      "logConfiguration": {
+        "logDriver": "awslogs",
+        "options": {
+          "awslogs-group": "/ecs/financial-nlp-task",
+          "awslogs-region": "us-east-1",
+          "awslogs-stream-prefix": "ecs",
+          "awslogs-create-group": "true"
+        }
+      }
+    }
+  ]
+}
+
+

@@ -1,0 +1,15 @@
+{
+  "containerOverrides": [
+    {
+      "name": "financial-nlp-container",
+      "command": [
+        "sh",
+        "-c",
+        "python src/load_financial_phrasebank.py && python src/explore_sentiment_data.py && python src/model_baseline_tfidf.py"
+      ]
+    }
+  ]
+}
+
+
+
